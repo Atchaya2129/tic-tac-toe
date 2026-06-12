@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tic Tac Toe</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Tic Tac Toe</h1>
+
+  <!-- GAME MODE -->
+  <div class="menu">
+    <button id="aiModeBtn">Play With AI</button>
+    <button id="twoPlayerBtn">2 Player Mode</button>
+  </div>
+
+  <!-- SCORE -->
+  <div class="scoreboard">
+    <h2>X Score: <span id="xScore">0</span></h2>
+    <h2>O Score: <span id="oScore">0</span></h2>
+  </div>
+
+  <!-- GAME BOARD -->
+  <div class="board">
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+  </div>
+
+  <!-- STATUS -->
+  <h2 id="status">Select Game Mode</h2>
+
+  <button id="restartBtn">Restart Game</button>
+
+  <!-- POPUP -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <h2 id="popupText"></h2>
+      <button onclick="closePopup()">Close</button>
+    </div>
+  </div>
+
+  <!-- CONFETTI -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <!-- MAIN JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
